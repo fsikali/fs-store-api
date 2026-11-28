@@ -1,4 +1,3 @@
-
 package com.fstechspace.fsstore.category.entity;
 
 import java.time.LocalDateTime;
